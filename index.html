@@ -2,52 +2,300 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-    <title>RouxAuto - Automotive Repair Shop</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RouxAuto — Mechanical Repair | Goodwood, WC</title>
+  <meta name="description" content="RouxAuto is a mechanical workshop in Goodwood, Western Cape. Manual gearbox repair, engine work, servicing, and mechanical diagnostics. Est. 2012. Call or WhatsApp Alan or Divan." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="RouxAuto — Mechanical Repair | Goodwood, WC" />
+  <meta property="og:description" content="Manual gearboxes, engines, servicing, and diagnostics. 4 Louis Trichardt Street, Goodwood Estate." />
+  <meta property="og:url" content="https://rouxauto.github.io/" />
+  <meta property="og:image" content="https://rouxauto.github.io/assets/images/rouxauto-logo.png" />
+  <link rel="icon" href="assets/images/rouxauto-logo.png" />
   <link rel="stylesheet" href="style.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AutoRepair",
+    "name": "RouxAuto",
+    "url": "https://rouxauto.github.io/",
+    "image": "https://rouxauto.github.io/assets/images/rouxauto-logo.png",
+    "telephone": "+27836573795",
+    "foundingDate": "2012",
+    "contactPoint": [
+      { "@type": "ContactPoint", "name": "Alan Roux", "telephone": "+27836573795", "contactType": "customer service" },
+      { "@type": "ContactPoint", "name": "Divan Roux", "telephone": "+27845945741", "contactType": "customer service" }
+    ],
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "4 Louis Trichardt Street",
+      "addressLocality": "Goodwood Estate",
+      "postalCode": "7460",
+      "addressRegion": "Western Cape",
+      "addressCountry": "ZA"
+    },
+    "geo": { "@type": "GeoCoordinates", "latitude": -33.90328, "longitude": 18.55121 },
+    "hasMap": "https://maps.app.goo.gl/poBniHTFcFh7w3Zv8",
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "08:00", "closes": "18:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:00", "closes": "15:00" }
+    ]
+  }
+  </script>
 </head>
 <body>
-  <header>
-    <nav>
-  <div class="logo">
-    <img src="assets/images/rouxauto-logo.png" alt="RouxAuto Logo" />
-    <h1>RouxAuto</h1>
-  </div>
-  <ul>
-    <li><a href="#">Home</a></li>
-    <li><a href="#services">Services</a></li>
-    <li><a href="#projects">Projects</a></li>
-    <li><a href="#contact">Contact</a></li>
-  </ul>
-</nav>
-    <section class="hero">
-      <h2>Automotive Electronics & ECU Repair</h2>
-      <p>Diagnostics | Repairs | Custom Builds</p>
-    </section>
+  <header class="site-header">
+    <nav class="nav">
+      <a class="logo" href="#top">
+        <img src="assets/images/rouxauto-logo.png" alt="RouxAuto, Goodwood auto repair shop, established 2012" />
+      </a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+      <label for="nav-toggle" class="nav-toggle-label">
+        <span class="sr-only">Menu</span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#gearbox">Gearbox</a></li>
+        <li><a href="#engine">Engine</a></li>
+        <li><a href="#diagnostics">Diagnostics</a></li>
+        <li><a href="#mechanics">Mechanics</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
   </header>
 
-  <main>
-    <section id="services">
-      <h2>Our Services</h2>
-      <ul>
-        <li>ECU Diagnostics & Repair</li>
-        <li>Auto Electrical Troubleshooting</li>
-        <li>Arduino & CAN Bus Projects</li>
+  <main id="top">
+    <section class="hero">
+      <p class="eyebrow">Goodwood, Western Cape · Est. 2012</p>
+      <h1>Mechanical repair.<br />Done properly.</h1>
+      <p class="lede">
+        RouxAuto is a mechanical workshop in Goodwood: manual gearboxes,
+        engines, servicing, and diagnostics.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="https://wa.me/27836573795">WhatsApp Alan</a>
+        <a class="btn btn-primary" href="https://wa.me/27845945741">WhatsApp Divan</a>
+        <a class="btn btn-ghost" href="#services">See the work</a>
+      </div>
+      <ul class="hero-facts">
+        <li><strong>Manual</strong> gearboxes only</li>
+        <li><strong>Engine</strong> mechanical repair</li>
+        <li><strong>Service</strong> and fault finding</li>
       </ul>
     </section>
 
-    <section id="projects">
-      <h2>Featured Projects</h2>
-      <p>Coming soon: CAN Bus Logger, DIY ECU Bench Tester, OBD-II Arduino Kit.</p>
+    <section id="services" class="section">
+      <div class="section-head">
+        <p class="eyebrow">What we do</p>
+        <h2>Four things. That’s the shop.</h2>
+        <p>Manual gearboxes, engines, servicing, and mechanical fault finding. That is the whole workshop.</p>
+      </div>
+      <div class="cards">
+        <a class="card" href="#gearbox">
+          <span class="card-index">01</span>
+          <h3>Manual gearbox</h3>
+          <p>Shift problems, noise, leaks, clutches, and rebuilds on manual transmissions.</p>
+        </a>
+        <a class="card" href="#engine">
+          <span class="card-index">02</span>
+          <h3>Engine</h3>
+          <p>Mechanical engine repair: timing, gaskets, leaks, cooling, and bottom-end work.</p>
+        </a>
+        <a class="card" href="#workshop">
+          <span class="card-index">03</span>
+          <h3>Services</h3>
+          <p>Routine mechanical servicing that keeps the engine and drivetrain in order.</p>
+        </a>
+        <a class="card" href="#diagnostics">
+          <span class="card-index">04</span>
+          <h3>Diagnostics</h3>
+          <p>Mechanical fault finding before parts are replaced. We tell you what we found.</p>
+        </a>
+      </div>
+    </section>
+
+    <section id="gearbox" class="section band">
+      <div class="split">
+        <div>
+          <p class="eyebrow">01 — Gearbox</p>
+          <h2>Manual gearboxes.</h2>
+          <p>
+            Hard shifts, grinding, a box that jumps out of gear, a clutch that slips,
+            or oil on the bellhousing. We diagnose the gearbox and clutch as a unit,
+            then repair or rebuild what is actually worn.
+          </p>
+        </div>
+        <ul class="work-list">
+          <li>Clutch, pressure plate, and release bearing</li>
+          <li>Synchromesh and gear-selection faults</li>
+          <li>Bearings, seals, and leak repairs</li>
+          <li>Gearbox removal, rebuild, and refit</li>
+          <li>Gearbox oil and inspection</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="engine" class="section">
+      <div class="split">
+        <div>
+          <p class="eyebrow">02 — Engine</p>
+          <h2>Engines, mechanically.</h2>
+          <p>
+            Knock, smoke, low oil pressure, overheating, a timing rattle, or a leak
+            that keeps coming back. The work is on the engine itself: gaskets,
+            timing, cooling, and the parts that wear.
+          </p>
+        </div>
+        <ul class="work-list">
+          <li>Timing belts, chains, and tensioners</li>
+          <li>Head gaskets and overheating</li>
+          <li>Oil leaks, seals, and consumption</li>
+          <li>Mounts, pulleys, and drive belts</li>
+          <li>Cooling system and water pumps</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="workshop" class="section band">
+      <div class="split">
+        <div>
+          <p class="eyebrow">03 — Services</p>
+          <h2>Workshop services.</h2>
+          <p>
+            Regular mechanical service, and the jobs that sit next to an engine
+            or gearbox repair. We service the car so the next fault is easier to see.
+          </p>
+        </div>
+        <ul class="work-list">
+          <li>Oil and filter service</li>
+          <li>Inspection before a long trip or a sale</li>
+          <li>Cooling-system service</li>
+          <li>Clutch hydraulics</li>
+          <li>Engine and gearbox mounts</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="diagnostics" class="section">
+      <div class="split">
+        <div>
+          <p class="eyebrow">04 — Diagnostics</p>
+          <h2>Find the fault first.</h2>
+          <p>
+            A noise, a vibration, a box that only misbehaves when hot. We road-test,
+            inspect, and measure before recommending a repair. You get a clear
+            finding, not a parts list.
+          </p>
+        </div>
+        <ul class="work-list">
+          <li>Road test and symptom check</li>
+          <li>Gearbox noise and shift diagnosis</li>
+          <li>Compression and mechanical health checks</li>
+          <li>Oil pressure and leak tracing</li>
+          <li>Overheating investigation</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section steps-wrap">
+      <div class="section-head">
+        <p class="eyebrow">How a job runs</p>
+        <h2>Look. Explain. Repair.</h2>
+      </div>
+      <ol class="steps">
+        <li>
+          <span>1</span>
+          <h3>Tell us the symptom</h3>
+          <p>What it does, when it does it, and what has already been tried.</p>
+        </li>
+        <li>
+          <span>2</span>
+          <h3>We diagnose</h3>
+          <p>Inspection and tests on the gearbox, engine, or the system that is failing.</p>
+        </li>
+        <li>
+          <span>3</span>
+          <h3>You approve the work</h3>
+          <p>We explain what we found and what the repair involves before we proceed.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section id="mechanics" class="section">
+      <div class="section-head">
+        <p class="eyebrow">The mechanics</p>
+        <h2>Talk to the people doing the work.</h2>
+      </div>
+      <div class="team">
+        <article class="mechanic">
+          <img src="assets/images/alan001.jpg" alt="Alan Roux, mechanic at RouxAuto" width="320" height="320" loading="lazy" />
+          <h3>Alan Roux</h3>
+          <p class="mechanic-links">
+            <a href="tel:+27836573795">083 657 3795</a>
+            <a href="https://wa.me/27836573795">WhatsApp</a>
+          </p>
+        </article>
+        <article class="mechanic">
+          <img src="assets/images/divan001.jpeg" alt="Divan Roux, mechanic at RouxAuto" width="320" height="320" loading="lazy" />
+          <h3>Divan Roux</h3>
+          <p class="mechanic-links">
+            <a href="tel:+27845945741">084 594 5741</a>
+            <a href="https://wa.me/27845945741">WhatsApp</a>
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div>
+        <p class="eyebrow">Goodwood, WC</p>
+        <h2>Bring the car in.</h2>
+        <p>Message the workshop with the make, the symptom, and when it started. We will tell you if it is work we do.</p>
+
+        <div class="visit">
+          <h3>Workshop</h3>
+          <address class="street">
+            4 Louis Trichardt Street<br />
+            Goodwood Estate<br />
+            7460
+          </address>
+          <a class="map-link" href="https://maps.app.goo.gl/poBniHTFcFh7w3Zv8">Open in Google Maps</a>
+          <table class="hours">
+            <tbody>
+              <tr><th scope="row">Mon–Fri</th><td>08:00 – 18:00</td></tr>
+              <tr><th scope="row">Saturday</th><td>08:00 – 15:00</td></tr>
+              <tr><th scope="row">Sunday</th><td>Closed</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <address class="contact-lines">
+        <a href="https://wa.me/27836573795" class="contact-line">
+          <span>WhatsApp · Alan</span>
+          <strong>083 657 3795</strong>
+        </a>
+        <a href="https://wa.me/27845945741" class="contact-line">
+          <span>WhatsApp · Divan</span>
+          <strong>084 594 5741</strong>
+        </a>
+      </address>
     </section>
   </main>
 
-  <footer id="contact">
-    <h3>Contact RouxAuto</h3>
-    <p>Email: 02jul@rouxauto.co.za</p>
-    <p>Whatsapp: 021 592 3414<p>
-    <p>Instagram: @rouxauto</p>
+  <footer>
+    <p>RouxAuto · Mechanical repair · 4 Louis Trichardt Street, Goodwood Estate · Est. 2012</p>
+    <p class="fine">Manual gearboxes, engines, services, and diagnostics.</p>
   </footer>
+
+  <script>
+    document.querySelectorAll(".nav ul a").forEach((link) => {
+      link.addEventListener("click", () => {
+        document.getElementById("nav-toggle").checked = false;
+      });
+    });
+  </script>
 </body>
 </html>
-
